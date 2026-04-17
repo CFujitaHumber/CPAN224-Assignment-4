@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test that the Form contents appear</description>
+   <name>Form Loads</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>010f09fe-0176-43af-86df-ea2dd863b498</testCaseGuid>
+</TestCaseEntity>

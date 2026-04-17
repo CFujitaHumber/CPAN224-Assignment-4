@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test with a valid Form entry</description>
+   <name>Valid Form Entry</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ec0acee-a9e1-4ac5-bd8a-45f2919983bd</testCaseGuid>
+</TestCaseEntity>
